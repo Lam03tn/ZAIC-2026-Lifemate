@@ -1,0 +1,2 @@
+https://huggingface.co/InterstellaB/LifeMate-Gipformer-68M/resolve/main/model.pt
+sha256: 3c78a7de90b7783147e866d605ab9f0acc36e53b0513b417230b3720233f00a5

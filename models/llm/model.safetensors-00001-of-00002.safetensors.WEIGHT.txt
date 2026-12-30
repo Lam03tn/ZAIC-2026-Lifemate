@@ -1,0 +1,2 @@
+https://huggingface.co/InterstellaB/LifeMate-Qwen3.5-4B/resolve/main/model.safetensors-00001-of-00002.safetensors
+sha256: ac88dc3a238cd40aa5e99da7d99d87c14a7c5f1f9414add5e65a6a0c59b9fb97

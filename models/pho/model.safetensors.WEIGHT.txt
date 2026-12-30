@@ -1,0 +1,2 @@
+https://huggingface.co/InterstellaB/LifeMate-PhoWhisper-large/resolve/main/model.safetensors
+sha256: 5e5a895accca553aa7a0b73b5995d8d1e331d9ad9ea51d7c1bb5a0aae9b0975f

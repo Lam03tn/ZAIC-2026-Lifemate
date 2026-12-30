@@ -1,0 +1,8 @@
+# Có sẵn trong base image unsloth/unsloth:core (CUDA 12.8.1, Python 3.12): không cần cài thêm.
+vllm==0.26.0
+torch==2.11.0
+transformers==5.17.0
+soundfile==0.14.0
+numpy==2.5.4
+jupyterlab==4.6.4
+# Môi trường riêng cho Gipformer: /work/gipenv (Python 3.12, torch 2.8.0+cu128, k2, kaldifeat, sentencepiece, lhotse) — đóng sẵn trong image.
