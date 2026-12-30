@@ -1,0 +1,50 @@
+{
+"weather.get_forecast": [
+"location"
+],
+"calendar.list_events": [
+"date_from",
+"date_to"
+],
+"smart_home.get_status": [
+"floor",
+"room",
+"type"
+],
+"bill_payment.list_bills": [
+"type"
+],
+"tv.guide": [
+"date"
+],
+"appliances.list": [
+"type"
+],
+"weather.get_current": [
+"location"
+],
+"chat_ott.read_chat": [
+"limit"
+],
+"home_security.list_alerts": [
+"since"
+],
+"email.list": [
+"unread_only"
+],
+"flights.search": [
+"passengers"
+],
+"food_delivery.order_history": [
+"limit"
+],
+"tasks.list": [
+"status"
+],
+"package_tracking.track": [
+"tracking_id"
+],
+"ride_hailing.get_ride": [
+"ride_id"
+]
+}
